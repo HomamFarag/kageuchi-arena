@@ -14,7 +14,9 @@ It was built to test a mode design: does an 8-minute match hold together, how fa
 
 ## Play
 
-Open `index.html` in a browser. There is nothing to install and nothing to build.
+**[Play it in your browser](https://homamfarag.github.io/kageuchi-arena/)**. There is nothing to install.
+
+To run it locally, download the repository and open `index.html`; there is nothing to build.
 
 | | Keyboard / mouse | Touch |
 |---|---|---|
